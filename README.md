@@ -162,3 +162,7 @@ To expose these as a real MCP server you would wrap the same `Tool` objects in a
 ## About
 
 Personal project, built with Claude Code (AI-assisted). It demonstrates agent-loop and tool-use **patterns**, not production scale. All sample data is **synthetic** (fictional people Alex/Jordan/Sam, Acme Co, example.com). No real API keys or secrets are bundled; the real LLM path reads its key from the environment only.
+
+## Origin
+
+This is a **clean-room, generic version** of tooling I build and use locally for real operational and process work. The internal originals stay private; this public version is sanitized — synthetic data only, no proprietary logic — and generalized so anyone (including me) can reuse it via [Claude Code](https://claude.com/claude-code). Built and maintained AI-assisted.
