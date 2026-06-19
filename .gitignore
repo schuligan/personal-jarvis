@@ -1,0 +1,20 @@
+# Secrets / env
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Local data store
+*.sqlite3
+.personal-jarvis/
+.jarvis-data/
+store.json

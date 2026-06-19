@@ -1,0 +1,8 @@
+# Runtime dependencies for personal-jarvis.
+# anthropic is OPTIONAL: only needed for the real LLM path. The default mock
+# mode (no ANTHROPIC_API_KEY) runs fully offline without it.
+anthropic>=0.40 ; extra == "llm"
+pydantic>=2.0
+rich>=13.0
+
+# Install the real-LLM path with:  pip install -e ".[llm]"
